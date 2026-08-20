@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+		<link rel="stylesheet" href="styles.css">
+		<title>The OpenApollo Project</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta charset="UTF-8">
+        <title></title>
+    </head>
+    <body>
+        <h1>The OpenApollo project</h1>
+        <hr>
+<!--Intro-->
+        <h2>Open Source amateur-rocket controller by The OpenApollo Project</h2>
+
+        <p id="topText">OpenApollo is an open source project with the goal of making one of the most difficult parts of
+            rocket design one of the easiest by providing high-level control for low-level hardware.</p>
+        <p class="versionDescriptor">newest</p>
+<!--OpenApollo V2-->
+        <p class="mainText">OpenApollo V2 is a significant step-up from its predecessor, with smaller profile,
+            low-level servo feedback control, and better system architecture.
+        </p>
+        <img class="circuitImg"src="3DV2.png" alt="OpenApollo V2" style="padding-top: 0px; margin-top:0px; width:25%;">
+        <p class="infoText">S P E C I F I C A T I O N S</p>
+        <ul class="specList" style="margin-left:8%;">
+            <li>I3G4250DTR Gyroscope</li>
+            <li>H3LIS200DLTR Accelerometer</li>
+            <li>MS561101BA03-50 Barometer and temperature sensor</li>
+            <li>STM32L412KBT6 as the Servo Feedback Controller [SFC]: Communicates with gyroscope and controls servo motors</li>
+            <li>STM32F745VET6 as the Master Peripheral Controller [MPC]: Communicates with GPS, Barometer, Accelerometer, SFC, Raspberry Pi CM5, and operates 4 high-power MOSFET switches</li>
+            <li>STM32G030F6P6 as a Flight Termination Controller [FTC]: Listens for heartbeats from both all modules, can reboot both STMs, or trigger emergency protocols, including controlling 3 MOSFET switches</li>
+            <li>Raspberry Pi CM5 running Linux, which can be used for resource-intensive calculations, and to set a flight path or protocols with easy, high-level code</li>
+            <li>HC-12 for telemetry (range can be increased greatly with an optimal 1/4th wavelength antenna)</li>
+            <li>NEO-M8N-0-based GPS module</li>
+        </ul>
+
+
+        <p class="versionDescriptor">legacy</p>
+<!--OpenApollo V1-->
+        <p class="mainText" style="padding: 0px; margin-bottom:0px;">OpenApollo V1 is a project made to cover all possible bases of rocket design.</p>
+        <img class="circuitImg"src="image-removebg-preview.png" alt="OpenApollo V1" style="padding-top: 0px; margin-top:0px; width:40%;">
+        <p class="mainText">
+            With a Raspberry Pi Compute Module 5 SoC as the brains, it can make instananeous and resource-intensive
+            calculations, all to provide the most accessible rocketry platform ever seen.<br><br>
+        </p>
+        <p class="infoText">S P E C I F I C A T I O N S</p>
+        <ul class="specList" style="margin-left:8%;">
+            <li>STM32F745VET6 handling sensors</li>
+            <li>9-Dimensional IMU with accelerometer, gyroscope, and magnetometer</li>
+            <li>MS561101BA03-50 Pressure and temperature sensor, up to 30k meters</li>
+            <li>STM32F042K6T6TR Emergency Flight Termination IC with redundant power and dedicated IO</li>
+            <li>12 Servo channels with 0.1R 2W Shunt resistors</li>
+            <li>PIC18F46K22 low-side current measurement on servos for failure detection and homing w/o switches</li>
+            <li>Seperate voltage rail for High-power pyrotechnics and Servo motors.</li>
+            <li>HC-12 433MHz module for long-range telemetry (up to multiple km with software and hardware tweaks)</li>
+            <li>NEO-M8N-0-based GPS module</li>
+            <li>Multiple available UART channels and pre-exposed I2C channels for add-on modules</li>
+            <li>High-power outputs with flyback diodes and high-current MOSFETs</li>
+            <li>OpenApollo Windows Desktop GUI for telemetry and remote control</li>
+        </ul>
+            <br>
+        <p class="mainText">
+            The largest goal of this project is to make a one size fits all solution
+            to the most complicated part of rocketry by unifying guidance, navigation, control, telemetry,
+            redundancy, and fault detection into a single modular and scalable system, hoping to inspire 
+            people to make their move into the field of rocketry
+        </p>
+<!--Links-->
+        <div style="border: 2px solid #686767;
+                    padding: 20px;
+                    margin-top: 30px;
+                    margin-left: 20%;
+                    margin-right: 20%;
+                    margin-bottom: 20px"
+                    id="repos"><p>
+            <a href="https://github.com/OpenApollo"> Github code & hardware repository</a><br>
+			<a href="https://ttzengineering.blogspot.com"> Check out the project's blog for more info</a>
+        </p></div>
+        <p class="mainText" id="updateText">OpenApollo V2 in the works; Chekc out blog for more info</p>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+<!--Footer-->
+        <div class="footer" id="foot">
+            <p id="contact">Contact: admin@openapollo.space<br>Hosted on github pages.</p>
+            <p id="copyright">Copyright (c) 2026 Tamás Z. Tóth. Licensed under the MIT License.</p>
+            <a href="https://pixabay.com/illustrations/earth-space-sunlight-sun-rays-1756274/" id="pixabay">Heading picture from qimono on Pixabay</a>
+        </div>
+
+
+        <script src="" async defer></script>
+    </body>
+</html>
